@@ -1,0 +1,72 @@
+.about {
+ background-image: url("/map.svg"); 
+ background-repeat: no-repeat;
+ background-size: cover;
+ position: relative;
+ padding: 144px 0;
+ margin-top: 200px;
+ 
+&__wrapper {
+    .container();
+ display: grid;  
+ grid-template-columns: repeat(2, 1fr); 
+ grid-template-areas:
+ "title container"
+ "greeting container"
+} 
+&__title {
+ grid-area: title; 
+ color: #0FFFD7; 
+ font-size: 64px; 
+ font-family: 'Doppio One', sans-serif;
+ font-weight: 400;
+}
+&__greeting {
+ grid-area: greeting;  
+ display: flex;
+ flex-direction: column;
+ gap: 16px;
+ background-color: #283035;
+ padding: 20px 40px;
+ border-radius: 10px;
+ align-self: flex-start;
+ max-width: 680px;
+}
+&__text--green {
+ font-size: 24px;  
+ color: #0FFFD7; 
+ font-weight: 600;
+}
+&__text {
+font-size: 20px;  
+}
+&__container {
+ grid-area: container; 
+ position: relative;  
+ justify-self: end;
+ margin-right: -100px;
+}
+&__image {
+ position: relative; 
+ width: 100%;
+ max-width: 750px;
+}
+&__services {
+ position: absolute;
+ top: 10%;
+ left: 22%;
+ z-index: 2;
+}
+&__services-title,
+&__list {
+ font-size: 22px; 
+}
+&__list {
+ display: flex; 
+ flex-direction: column;
+ gap: 5px;
+}
+&__item {
+ color: #F8003D; 
+}
+}

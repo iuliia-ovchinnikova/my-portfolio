@@ -1,0 +1,33 @@
+.stages {
+  .container();
+  margin-top: 200px;
+
+&__title {
+ grid-area: title; 
+ color: #0FFFD7; 
+ font-size: 64px; 
+ font-family: 'Doppio One', sans-serif;
+ font-weight: 400;
+}
+ 
+&__list {
+  counter-reset: item;
+  list-style: none;
+  font-size: 24px;
+  width: 100%;
+  max-width: 800px;
+  padding: 0;
+  margin: 0;
+}
+&__item {
+  counter-increment: item;
+  border-bottom: rgba(175, 175, 175, 0.3) solid 0.5px;
+  padding: 20px 0;
+  &::before {
+    content: counter(item, decimal-leading-zero) " ";
+    color: #ffffff;
+    font-weight: 600;
+    padding-right: 44px;
+  }
+}
+}
