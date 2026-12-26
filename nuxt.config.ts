@@ -8,7 +8,7 @@ export default defineNuxtConfig({
     baseURL: '/my-portfolio/', // имя вашего репозитория
      head: {
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/icon.ico' },
+        { rel: 'icon', type: 'image/x-icon', href: '/my-portfolio/icon.ico' },
         {
           rel: 'preconnect',
           href: 'https://fonts.googleapis.com'
