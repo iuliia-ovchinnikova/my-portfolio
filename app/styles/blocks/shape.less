@@ -4,6 +4,7 @@
  margin-bottom: 200px; 
 
  &__form {
+ grid-area: form; 
  width: 100%;
  max-width: 563px;
  padding: 40px 51px;
@@ -95,5 +96,17 @@
   border: none;
   color: #000000;
   font-size: 16x;
+}
+&__grid {
+ display: grid;  
+ grid-template-columns: repeat(2, 1fr); 
+ grid-template-areas:
+ "title image"
+ "form image" 
+}
+&__image {
+ grid-area: image;  
+ align-self: flex-end;
+ justify-self: end;
 }
 }

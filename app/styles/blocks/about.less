@@ -10,6 +10,7 @@
     .container();
  display: grid;  
  grid-template-columns: repeat(2, 1fr); 
+ gap: 5px 106px;
  grid-template-areas:
  "title container"
  "greeting container"
@@ -20,6 +21,8 @@
  font-size: 64px; 
  font-family: 'Doppio One', sans-serif;
  font-weight: 400;
+ padding: 0;
+ margin: 0;
 }
 &__greeting {
  grid-area: greeting;  
@@ -36,9 +39,13 @@
  font-size: 24px;  
  color: #0FFFD7; 
  font-weight: 600;
+ padding: 0;
+ margin: 0;
 }
 &__text {
 font-size: 20px;  
+padding: 0;
+margin: 0;
 }
 &__container {
  grid-area: container; 
@@ -50,16 +57,20 @@ font-size: 20px;
  position: relative; 
  width: 100%;
  max-width: 750px;
+ object-fit: cover;
 }
 &__services {
  position: absolute;
  top: 10%;
- left: 22%;
+ left: 20%;
  z-index: 2;
 }
 &__services-title,
 &__list {
  font-size: 22px; 
+}
+&__services-title {
+ padding-left: 20px;
 }
 &__list {
  display: flex; 

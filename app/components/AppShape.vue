@@ -1,5 +1,6 @@
 <template>
   <section class="shape">
+    <div class="shape__grid">
     <h3 class="shape__title">Contact me</h3>
 
     <form class="shape__form" action="https://formspree.io/f/xrpgodvd" method="POST" @submit.prevent="onSubmit">
@@ -16,6 +17,8 @@
       <button type="submit" class="shape__form-btn">Отправить</button>
     </form>
 
+    <img class="shape__image" src="/uliya.png">
+
     <!-- Модальное окно успеха -->
     <div class="shape__modal-overlay" v-show="showModal">
       <div class="shape__modal">
@@ -26,6 +29,7 @@
         </p>
         <button type="button" class="shape__modal-btn" @click="showModal = false">Закрыть</button>
       </div>
+    </div>
     </div>
   </section>
 </template>
