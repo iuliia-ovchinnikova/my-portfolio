@@ -5,10 +5,10 @@
    <h1 class="cover__title">frontend</h1> 
    <h2 class="cover__subtitle">разработка</h2>
    </div>
-   <button class="cover__button">
+   <a class="cover__button" href="#contact">
     <span>подробнее</span>
     <img class="cover__icon" src="/arrow.svg">
-    </button>
+    </a>
    <div class="cover__tag">Устали от шаблонных сайтов?</div>
    <div class="cover__offer">
     <div class="cover__text">Разработаю современный сайт (лендинг, визитку) на чистом коде</div>

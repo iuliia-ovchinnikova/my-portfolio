@@ -1,5 +1,5 @@
 <template>
-  <section class="shape">
+  <section class="shape" id="contact">
     <div class="shape__grid">
     <h3 class="shape__title">Contact me</h3>
 
