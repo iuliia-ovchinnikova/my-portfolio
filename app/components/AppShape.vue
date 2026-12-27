@@ -16,9 +16,9 @@
 
       <button type="submit" class="shape__form-btn">Отправить</button>
     </form>
-
+    
     <img class="shape__image" src="/uliya.png">
-
+   
     <!-- Модальное окно успеха -->
     <div class="shape__modal-overlay" v-show="showModal">
       <div class="shape__modal">
